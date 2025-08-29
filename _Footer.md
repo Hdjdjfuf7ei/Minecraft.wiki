@@ -1,1 +1,1 @@
-g
+Copyright Lotosia (c) 2025
